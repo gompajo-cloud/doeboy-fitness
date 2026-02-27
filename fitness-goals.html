@@ -1,0 +1,50 @@
+<!-- fitness-goals.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Goals | DoeBoy Fitness</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">DoeBoy<span>Fitness</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="daily-workouts.html">Daily Workouts</a></li>
+            <li><a href="healthy-diets.html">Healthy Diets</a></li>
+            <li><a href="fitness-goals.html" class="active">Fitness Goals</a></li>
+            <li><a href="fitness-lifestyle.html">Lifestyle</a></li>
+            <li><a href="gyms-near-me.html">Gyms Near Me</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-section">
+        <div class="container text-center">
+            <h2>Select Your <span>Goal</span></h2>
+            <div class="goal-selector">
+                <select id="goal-dropdown" onchange="showGoalPlan()">
+                    <option value="none">-- Select a Goal --</option>
+                    <option value="weight-loss">Weight Loss</option>
+                    <option value="muscle-gain">Muscle Gain</option>
+                    <option value="body-shape">Specific Body Shape</option>
+                    <option value="mental-fitness">Mental Fitness</option>
+                    <option value="endurance">Endurance Improvement</option>
+                </select>
+            </div>
+            
+            <div id="goal-result" class="goal-result card hidden">
+                <h3 id="plan-title"></h3>
+                <p id="plan-desc"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DoeBoy Fitness. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

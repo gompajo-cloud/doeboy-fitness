@@ -1,0 +1,43 @@
+<!-- gyms-near-me.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gyms Near Me | DoeBoy Fitness</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">DoeBoy<span>Fitness</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="daily-workouts.html">Daily Workouts</a></li>
+            <li><a href="healthy-diets.html">Healthy Diets</a></li>
+            <li><a href="fitness-goals.html">Fitness Goals</a></li>
+            <li><a href="fitness-lifestyle.html">Lifestyle</a></li>
+            <li><a href="gyms-near-me.html" class="active">Gyms Near Me</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-section">
+        <div class="container">
+            <h2 class="text-center">Find a <span>Gym</span></h2>
+            <div class="map-controls text-center">
+                <input type="text" id="city-search" placeholder="Enter city name...">
+                <button class="btn btn-primary" onclick="searchCity()">Search</button>
+                <button class="btn btn-secondary" onclick="findNearMe()">Find Near Me</button>
+            </div>
+            <div id="map" class="map-container"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DoeBoy Fitness. All rights reserved.</p>
+    </footer>
+
+    <!-- Replace YOUR_API_KEY with your actual Google Maps API Key -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places&callback=initMap" async defer></script>
+    <script src="script.js"></script>
+</body>
+</html>
