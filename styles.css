@@ -139,4 +139,5 @@ footer {
 @media (max-width: 768px) {
     .nav-links { display: none; /* In a full build, add a hamburger menu toggle here */ }
     .hero h1 { font-size: 2.5rem; }
+
 }
